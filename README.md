@@ -18,7 +18,7 @@ The site is static. Uploaded images are processed in the browser and are not sen
 
 ## Deploy with Vercel and track visits
 
-Import this repository in Vercel and keep the project root as `./`. Vercel can serve the existing static site directly; no build command or output directory is needed. Connect the repository to enable automatic deployments on pushes.
+Import this repository in Vercel and keep the project root as `./`. The included `vercel.json` serves the static site from the repository root, where `index.html` and the PWA assets live. Connect the repository to enable automatic deployments on pushes.
 
 To track page views, open the project in Vercel, go to **Analytics**, and enable **Web Analytics**. The site is already configured with the `@vercel/analytics` package (bundled in `dist/analytics.min.js`), so analytics will automatically start working once you enable it in the Vercel dashboard. Analytics data appears in the project's **Analytics** dashboard after visits.
 
