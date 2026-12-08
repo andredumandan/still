@@ -18,4 +18,6 @@ Import this repository in Vercel and keep the project root as `./`. Vercel can s
 
 To track page views, open the project in Vercel, go to **Analytics**, and enable **Web Analytics**. Vercel generates project-specific tracking routes when Analytics is enabled. Copy the plain HTML tracking script path for the project and set it as `vercelAnalyticsPath` near the top of the inline script in `index.html`, then deploy again. Analytics data appears in the project's **Analytics** dashboard after visits. The tracking hook is inactive until that path is configured.
 
+To collect real-user performance metrics, enable **Speed Insights** in the same Vercel project. In Vercel's setup guide, select **Other** or **HTML** instead of **Next.js**; this repository has no Next.js app, so don't run the package/component instructions shown for Next.js. Use the plain HTML script path Vercel gives you, set it in `vercelSpeedInsightsPath` in `index.html`, then redeploy. Metrics will appear in the project's **Speed Insights** dashboard after real visits to the Vercel deployment. Speed Insights is available on all Vercel plans.
+
 The app continues to process selected images locally in the browser; it does not upload them to Vercel.
