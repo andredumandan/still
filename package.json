@@ -1,0 +1,25 @@
+{
+  "name": "still",
+  "version": "1.0.0",
+  "description": "A browser-based photo metadata and color palette tool",
+  "type": "module",
+  "scripts": {
+    "build:analytics": "esbuild analytics.js --bundle --minify --outfile=dist/analytics.min.js --format=iife",
+    "build": "npm run build:analytics"
+  },
+  "keywords": [
+    "image",
+    "photos",
+    "exif",
+    "metadata",
+    "palette"
+  ],
+  "author": "andredumandan",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
