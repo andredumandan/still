@@ -11,3 +11,11 @@ Open `index.html` in a modern browser. No build step or server is required.
 The included GitHub Actions workflow deploys the site on every push to `main`. In the repository, open **Settings → Pages** and set the source to **GitHub Actions**. After that one-time setting, pushes to `main` publish automatically.
 
 The site is static. Uploaded images are processed in the browser and are not sent to a server.
+
+## Deploy with Vercel and track visits
+
+Import this repository in Vercel and keep the project root as `./`. Vercel can serve the existing static site directly; no build command or output directory is needed. Connect the repository to enable automatic deployments on pushes.
+
+To track page views, open the project in Vercel, go to **Analytics**, and enable **Web Analytics**. Vercel generates project-specific tracking routes when Analytics is enabled. Copy the plain HTML tracking script path for the project and set it as `vercelAnalyticsPath` near the top of the inline script in `index.html`, then deploy again. Analytics data appears in the project's **Analytics** dashboard after visits. The tracking hook is inactive until that path is configured.
+
+The app continues to process selected images locally in the browser; it does not upload them to Vercel.
